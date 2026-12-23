@@ -1,0 +1,12 @@
+# 本地临时文件 / 发行产物
+release-assets/
+*.fsh
+*.fsplugin
+*.zip
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
