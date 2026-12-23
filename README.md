@@ -8,7 +8,7 @@
 
 ## 下载与安装
 
-1. 打开 [Releases](../../releases/latest)，下载最新的 `.fsh` 安装包（当前为 `costnote·qi_qi233-3.20.1.fsh`）。
+1. 打开 [Releases](../../releases/latest)，下载最新的 `.fsh` 安装包（当前为 `costnote.qi_qi233-3.20.1.fsh`）。
 2. 在方时课表中打开该安装包，按提示安装或覆盖升级。
 3. 升级不会清除已有账目；卸载插件会删除插件内数据，重要账目请先导出。
 
